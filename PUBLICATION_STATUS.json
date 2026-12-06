@@ -1,0 +1,15 @@
+{
+  "schema": "apf.publication_status.v1",
+  "updated": "2026-12-06",
+  "published_paper": {
+    "paper": 2,
+    "title": "APF Paper 2 \u2014 Finite Admissibility and the Failure of Global Description",
+    "version": "7.5",
+    "version_doi": "10.5281/zenodo.22819524",
+    "url": "https://admissibilityphysics.com/papers/paper-2/"
+  },
+  "public_catalog": "https://admissibilityphysics.com/corpus.json",
+  "bundled_source_commit": "adcba36455aeb3c08c1d6e1496d55a12b6753b69",
+  "companion_snapshot_status": "historical; publication currency is not code currency",
+  "evidence_scope": "Read published assumptions and exact code before using a claim. Graphs are visualizations, not check execution."
+}
