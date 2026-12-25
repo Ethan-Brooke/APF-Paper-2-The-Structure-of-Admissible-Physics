@@ -1,11 +1,13 @@
 # Reviewers' Guide — APF Paper 2: The Structure of Admissible Physics: Non-Closure, Gauge Origin, Capacity Counting, and the 61-Type Partition
 
+> **Edition note.** This guide describes a companion snapshot. For the published argument, use [Paper 2 v7.5](https://admissibilityphysics.com/papers/paper-2/) and the [citation guide](ai_context/CITING.md). For the separate Lean example, see [The Quantum Chain V1.9](https://admissibilityphysics.com/quantum-chain/#proof).
+
 This guide is the physics-first walkthrough for peer reviewers of The Structure of Admissible Physics: Non-Closure, Gauge Origin, Capacity Counting, and the 61-Type Partition. It addresses the structural assumptions, anticipated objections, and falsification surfaces of the paper's argument. The intended audience is a peer reviewer with a background in physics or mathematics.
 
-The guide complements three other verification routes:
+The companion also includes the following resources.
 - The [executable codebase](apf/) (run `python verify_all.py` for the full 20-check verification; `--paper2-core` is the fast path);
 - The [Colab notebook](APF_Reviewer_Walkthrough.ipynb) (zero-install, theorem-by-theorem cells with prose + code);
-- The [interactive derivation DAG](https://ethan-brooke.github.io/APF-Paper-2-The-Structure-of-Admissible-Physics/) (hover-for-details, click-for-dependencies, animated verification).
+- The [interactive derivation DAG](https://ethan-brooke.github.io/APF-Paper-2-The-Structure-of-Admissible-Physics/) (hover-for-details, click-for-dependencies, animated dependency order).
 
 ---
 
@@ -186,13 +188,13 @@ This stratification is a deliberate methodological commitment: matrices are deri
 
 ## The complex-field justification
 
-The complex numbers as the unique admissible amplitude field is not a postulate but a derived selection (Paper 1 T2c, with proved exclusions $P_{\rm tom}$ and $P_{\rm cls}$ ruling out $\mathbb{R}$ and $\mathbb{H}$ respectively). This paper does not re-derive the complex-field selection; it inherits from Paper 1 ($T_{2c}$, with proved exclusions $P_{\rm tom}$ and $P_{\rm cls}$). For the original derivation, see Paper 1's [REVIEWERS_GUIDE.md](https://github.com/Ethan-Brooke/The-Enforceability-of-Distinction/blob/main/REVIEWERS_GUIDE.md).
+The complex numbers as the unique admissible amplitude field is not a postulate but a derived selection (Paper 1 T2c, with proved exclusions $P_{\rm tom}$ and $P_{\rm cls}$ ruling out $\mathbb{R}$ and $\mathbb{H}$ respectively). This paper does not re-derive the complex-field selection; it inherits from Paper 1 ($T_{2c}$, with proved exclusions $P_{\rm tom}$ and $P_{\rm cls}$). For the original derivation, see Paper 1's [REVIEWERS_GUIDE.md](https://github.com/Ethan-Brooke/APF-Paper-1-The-Enforceability-of-Distinction/blob/main/REVIEWERS_GUIDE.md).
 
 ---
 
 ## Citation and Zenodo
 
-This repository is the executable mathematical appendix to APF Paper 2. The canonical archival deposit is at [https://doi.org/10.5281/zenodo.18439274](https://doi.org/10.5281/zenodo.18439274) (DOI: 10.5281/zenodo.18439274).
+Use [Paper 2 v7.5](https://doi.org/10.5281/zenodo.22819524) for this published edition. The [concept DOI](https://doi.org/10.5281/zenodo.18439274) follows the work across editions.
 
 ---
 

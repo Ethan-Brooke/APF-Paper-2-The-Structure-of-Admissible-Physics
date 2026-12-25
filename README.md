@@ -1,9 +1,17 @@
 # Finite Admissibility and the Failure of Global Description
 
-> **Published editions and repository scope — reviewed 2026-12-06.** This repository contains companion materials for APF Paper 2. For the published text, exact-edition citations, and links to its supplements, start with [the Reading Room entry](https://admissibilityphysics.com/papers/paper-2/). The catalog currently lists main-paper version **7.5**, [DOI 10.5281/zenodo.22819524](https://doi.org/10.5281/zenodo.22819524).
+> **Published editions and repository scope — reviewed 2026-12-24.** This repository contains companion materials for APF Paper 2. For the published text, exact-edition citations, and links to its supplements, start with [the Reading Room entry](https://admissibilityphysics.com/papers/paper-2/). The catalog currently lists main-paper version **7.5**, [DOI 10.5281/zenodo.22819524](https://doi.org/10.5281/zenodo.22819524).
 >
-> For the wider corpus, use the [reading guide](https://admissibilityphysics.com/start-here.html), [topic routes](https://admissibilityphysics.com/topics.html), and [complete Reading Room](https://admissibilityphysics.com/reading-room.html). Repository contents and bundled AI context may describe an earlier snapshot; do not infer their currency from the paper DOI. Executable checks report computations, and their results must be interpreted at their stated scope.
+> For the wider corpus, use the [reading guide](https://admissibilityphysics.com/start-here.html), [topic routes](https://admissibilityphysics.com/topics.html), and [complete Reading Room](https://admissibilityphysics.com/reading-room.html). Bundled manuscripts, code and historical notes may predate this edition. Executable checks report computations, and their results must be interpreted at their stated scope.
 
+
+## How far can a local description go?
+
+The quantum construction specifies a single setting for its tests. Extending its conclusions to arbitrary physical settings would require a further argument.
+
+[The Quantum Chain V1.9](https://github.com/Ethan-Brooke/The-Quantum-Chain) verifies the reconstruction in Lean 4 for one system drawn in Spencer-Brown’s calculus. The trace rule gives each answer’s share of the recording cost. Its interpretation as a probability remains open.
+
+[Animated walkthrough](https://admissibilityphysics.com/) · [Try the record experiment](https://admissibilityphysics.com/#record-test) · [What V1.9 proves](https://admissibilityphysics.com/quantum-chain/#proof) · [How to cite this work](ai_context/CITING.md)
 
 [AI reading entry point](START_HERE.md) · [Preserved previous README](history/github-refresh-2026-12-06/README.md)
 
